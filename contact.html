@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Proposal | Jigs Premier Janitors</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .form-control {
+            width: 100%;
+            padding: 16px 20px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(15, 23, 42, 0.1);
+            border-radius: var(--radius);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition);
+            margin-bottom: 20px;
+        }
+        .form-control:focus {
+            outline: none;
+            border-color: var(--secondary);
+            background: white;
+            box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.1);
+        }
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--primary);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 80px;
+            align-items: start;
+        }
+        @media (max-width: 1024px) {
+            .contact-grid { gap: 40px; }
+            h1 { font-size: 3rem !important; }
+        }
+        @media (max-width: 768px) {
+            .contact-grid { grid-template-columns: 1fr; gap: 40px; text-align: center; }
+            .glass-card { padding: 30px !important; }
+            h1 { font-size: 2.5rem !important; }
+            .form-row { grid-template-columns: 1fr !important; }
+        }
+        
+        /* Premium Spinner */
+        .spinner {
+            width: 18px;
+            height: 18px;
+            border: 2px solid white;
+            border-top: 2px solid transparent;
+            border-radius: 50%;
+            display: inline-block;
+            animation: spin 0.8s linear infinite;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+
+    <header class="scrolled light-bg">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">JIGS<span>PREMIER</span></a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="contact.html" class="btn btn-primary">Get Proposal</a>
+                </div>
+
+                <div class="menu-toggle">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="background: var(--accent); padding: 140px 0 80px;">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <div class="reveal">
+                    <span style="color: var(--secondary); font-weight: 700;">GET STARTED</span>
+                    <h1 style="font-size: 3.5rem; margin-top: 10px;">Request a <span class="gradient-text">Proposal</span></h1>
+                    <p style="margin: 30px 0 50px; font-size: 1.1rem; color: var(--text-muted);">Ready to experience the Jigs Premier difference? Fill out the form or contact us directly for a customized service plan for your Toronto facility.</p>
+                    
+                    <div style="margin-bottom: 30px;">
+                        <h4 style="margin-bottom: 5px;">Headquarters</h4>
+                        <p style="color: var(--text-muted);">100 University Ave, Toronto, ON M5J 1V6</p>
+                    </div>
+                    <div style="margin-bottom: 30px;">
+                        <h4 style="margin-bottom: 5px;">Direct Line</h4>
+                        <p style="color: var(--text-muted);">(123) 456-7890</p>
+                    </div>
+                </div>
+
+                <div class="glass-card reveal" style="padding: 50px; background: white;">
+                    <form id="contactForm">
+                        <div class="form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div>
+                                <label for="first_name">Contact Person</label>
+                                <input type="text" id="first_name" class="form-control" placeholder="FullName" required>
+                            </div>
+                            <div>
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" class="form-control" placeholder="e.g. Toronto Tech Inc." required>
+                            </div>
+                        </div>
+                        
+                        <label for="email">Business Email</label>
+                        <input type="email" id="email" class="form-control" placeholder="name@company.com" required>
+                        
+                        <label for="service">Interested Service</label>
+                        <select id="service" class="form-control">
+                            <option>Corporate Janitorial</option>
+                            <option>Office Detailed Cleaning</option>
+                            <option>Post-Construction</option>
+                            <option>Specialized Facility Care</option>
+                        </select>
+                        
+                        <label for="message">Project Brief</label>
+                        <textarea id="message" class="form-control" style="height: 120px;" placeholder="Tell us about your space (sq ft, frequency, special needs)..."></textarea>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%; height: 60px; font-size: 1.1rem;">Submit Proposal Request</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Unified Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color: white; margin-bottom: 20px; display: block;">JIGS<span>PREMIER</span></a>
+                    <p style="color: rgba(255,255,255,0.6);">Toronto's premier commercial cleaning partner. Precision maintenance for professional spaces.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Office Cleaning</a></li>
+                        <li><a href="services.html">Janitorial Care</a></li>
+                        <li><a href="services.html">Construction</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+1234567890">(123) 456-7890</a></li>
+                        <li><a href="mailto:info@jigspremier.com">info@jigspremier.com</a></li>
+                        <li>Toronto, ON</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Jigs Premier Janitors. All rights reserved.</p>
+                <p>Built with Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

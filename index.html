@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jigs Premier Janitors | Premium Commercial Cleaning Toronto</title>
+    <meta name="description" content="Toronto's leading commercial cleaning service. Trusted by elite businesses for janitorial and office maintenance.">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Modern Toast Style */
+        .toast-notification {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--primary);
+            color: white;
+            padding: 20px 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            transform: translateX(120%);
+            transition: transform 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            z-index: 2000;
+        }
+        .toast-notification.show { transform: translateX(0); }
+        
+        /* Custom UI Bits */
+        .stat-badge {
+            background: rgba(14, 165, 233, 0.1);
+            color: var(--secondary);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Clean Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">JIGS<span>PREMIER</span></a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="contact.html" class="btn btn-primary">Get Proposal</a>
+                </div>
+
+                <div class="menu-toggle">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Luxury Hero Section -->
+    <section class="hero">
+        <img src="C:/Users/IT ZONE/.gemini/antigravity/brain/dc56f64d-2677-494c-9b27-ba29a1cb9fe1/hero_office_cleaning_jpg_1767335248028.png" alt="Toronto Office Cleaning" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="reveal">
+                <span class="hero-badge">Toronto's Leading Experts</span>
+                <h1>Excellence in <br><span class="gradient-text">Commercial Cleaning</span></h1>
+                <p>Jigs Premier Janitors delivers bespoke cleaning solutions for high-end corporate spaces, retail environments, and medical facilities.</p>
+                <div class="hero-cta">
+                    <a href="contact.html" class="btn btn-primary">Request Proposal</a>
+                    <a href="https://wa.me/1234567890" class="btn btn-whatsapp">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.539 2.016 2.041-.536c0.908.514 1.838.8 2.781.8 3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.587-5.767-5.768-5.767zM12.031 0c6.644 0 12.031 5.387 12.031 12.031 0 2.128-.553 4.126-1.517 5.86l-1.603 6.109-6.109-1.603c-1.734.964-3.732 1.517-5.86 1.517-6.644 0-12.031-5.387-12.031-12.031 0-6.644 5.387-12.031 12.031-12.031z"/></svg>
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section>
+        <div class="container">
+            <div class="reveal" style="text-align: center; margin-bottom: 60px;">
+                <h2 style="font-size: 3rem;">Why Industry Leaders <span class="gradient-text">Choose Us</span></h2>
+                <p style="max-width: 700px; margin: 20px auto;">We don't just clean; we maintain the professional image of your business with meticulous attention to detail.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div class="glass-card reveal">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <h3>Precision Quality</h3>
+                    <p>Our 50-point inspection checklist ensures every surface is sanitized and polished to perfection.</p>
+                </div>
+                <div class="glass-card reveal" style="transition-delay: 0.1s;">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Fully Bonded</h3>
+                    <p>Comprehensive insurance and background-checked staff provide absolute security for your facility.</p>
+                </div>
+                <div class="glass-card reveal" style="transition-delay: 0.2s;">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>Eco-Premium</h3>
+                    <p>We use hospital-grade, environmentally responsible cleaning agents that are safe for your team.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Visual Grid -->
+    <section style="background: var(--primary); color: white; padding: 120px 0;">
+        <div class="container">
+            <div class="reveal section-header" style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 60px;">
+                <div>
+                    <h2 style="color: white; font-size: 2.5rem;">Bespoke <span class="gradient-text">Pro-Services</span></h2>
+                    <p style="color: rgba(255,255,255,0.7); margin-top: 15px;">Tailored solutions for Toronto's diverse commercial landscape.</p>
+                </div>
+                <a href="services.html" class="btn btn-outline" style="border-color: white; color: white;">Explore Services</a>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px;">
+                <!-- Service 1 -->
+                <div class="reveal" style="position: relative; border-radius: var(--radius); overflow: hidden; height: 400px;">
+                    <img src="C:/Users/IT ZONE/.gemini/antigravity/brain/dc56f64d-2677-494c-9b27-ba29a1cb9fe1/service_janitorial_jpg_1767335271844.png" alt="Janitorial Services" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
+                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 40px; background: linear-gradient(transparent, rgba(0,0,0,0.9));">
+                        <h3 style="color: white; margin-bottom: 10px;">Corporate Janitorial</h3>
+                        <p style="color: rgba(255,255,255,0.8); font-size: 0.95rem;">Daily facility management for high-rise offices and corporate hubs.</p>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="reveal" style="position: relative; border-radius: var(--radius); overflow: hidden; height: 400px; transition-delay: 0.1s;">
+                    <img src="C:/Users/IT ZONE/.gemini/antigravity/brain/dc56f64d-2677-494c-9b27-ba29a1cb9fe1/service_construction_jpg_1767335297154.png" alt="Post-Construction" style="width: 100%; height: 100%; object-fit: cover;">
+                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 40px; background: linear-gradient(transparent, rgba(0,0,0,0.9));">
+                        <h3 style="color: white; margin-bottom: 10px;">Post-Construction</h3>
+                        <p style="color: rgba(255,255,255,0.8); font-size: 0.95rem;">Meticulous cleanup for new developments and luxury renovations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Banner -->
+    <section>
+        <div class="container reveal">
+            <div class="glass-card" style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: white; text-align: center; border: none;">
+                <h2 style="color: white; margin-bottom: 1.5rem;">Ready to Elevate Your Space?</h2>
+                <p style="color: rgba(255,255,255,0.8); margin-bottom: 2.5rem; max-width: 600px; margin-inline: auto;">Join 150+ Toronto businesses that trust Jigs Premier Janitors for a spotless professional image.</p>
+                <div class="cta-group" style="display: flex; justify-content: center; gap: 20px;">
+                    <a href="contact.html" class="btn btn-primary" style="background: var(--secondary);">Book a Free Walkthrough</a>
+                    <a href="tel:+1234567890" class="btn btn-outline" style="border-color: white; color: white;">Call (123) 456-7890</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unified Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color: white; margin-bottom: 20px; display: block;">JIGS<span>PREMIER</span></a>
+                    <p style="color: rgba(255,255,255,0.6);">Toronto's premier commercial cleaning partner. Precision maintenance for professional spaces.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Office Cleaning</a></li>
+                        <li><a href="services.html">Janitorial Care</a></li>
+                        <li><a href="services.html">Construction</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+1234567890">(123) 456-7890</a></li>
+                        <li><a href="mailto:info@jigspremier.com">info@jigspremier.com</a></li>
+                        <li>Toronto, ON</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Jigs Premier Janitors. All rights reserved.</p>
+                <p>Built with Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
